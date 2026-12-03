@@ -27,16 +27,35 @@ void sum_odds() {
     (void)acc;
 }
 
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
 extern "C" int swift_hollow();
-extern "C" void vivid_kite();
-extern "C" void clever_haven();
+extern "C" void sable_willow();
+extern "C" void ivory_cove();
+extern "C" void placid_prism();
 
 int main() {
     midpoint_value();
     cube_value();
     max_of_two();
     sum_odds();
-    vivid_kite();
-    clever_haven();
+    absolute_diff();
+    is_palindrome();
+    sable_willow();
+    ivory_cove();
+    placid_prism();
     return swift_hollow();
 }
