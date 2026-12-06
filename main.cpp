@@ -42,10 +42,25 @@ void is_palindrome() {
     (void)palindrome;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
 extern "C" int swift_hollow();
-extern "C" void sable_willow();
-extern "C" void ivory_cove();
-extern "C" void placid_prism();
+extern "C" void noble_crescent();
+extern "C" void still_maple();
+extern "C" void noble_harbor();
+extern "C" void vivid_crescent();
 
 int main() {
     midpoint_value();
@@ -54,8 +69,11 @@ int main() {
     sum_odds();
     absolute_diff();
     is_palindrome();
-    sable_willow();
-    ivory_cove();
-    placid_prism();
+    xor_checksum();
+    integer_sqrt();
+    noble_crescent();
+    still_maple();
+    noble_harbor();
+    vivid_crescent();
     return swift_hollow();
 }
